@@ -1,0 +1,526 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Ariel Karas project evidence page for hardware-aware DevOps, CI/CD automation, Docker, AWS ECR, Jenkins and Kubernetes capstone patterns.">
+  <title>Ariel Karas | Project Evidence</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #182332;
+      --muted: #526071;
+      --line: #c7d4df;
+      --soft: #eef5f9;
+      --panel: #ffffff;
+      --accent: #1f5f8f;
+      --accent-2: #2f7b6f;
+      --warning: #805a22;
+      --shadow: 0 14px 38px rgba(24, 35, 50, 0.10);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      color: var(--ink);
+      background: #f7fafc;
+      line-height: 1.45;
+      overflow-x: hidden;
+      width: 100%;
+      max-width: 100%;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration-thickness: 1px;
+      text-underline-offset: 3px;
+    }
+
+    .page {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 28px 22px 44px;
+      overflow-x: hidden;
+    }
+
+    header {
+      display: grid;
+      grid-template-columns: minmax(0, 1.5fr) minmax(280px, 0.9fr);
+      gap: 26px;
+      align-items: end;
+      padding: 30px 0 24px;
+      border-bottom: 2px solid var(--line);
+      max-width: 100%;
+    }
+
+    .eyebrow {
+      margin: 0 0 8px;
+      color: var(--accent);
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0;
+      text-transform: uppercase;
+      overflow-wrap: anywhere;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 42px;
+      line-height: 1.05;
+      letter-spacing: 0;
+    }
+
+    .subtitle {
+      margin: 12px 0 0;
+      max-width: 760px;
+      color: var(--muted);
+      font-size: 18px;
+      overflow-wrap: anywhere;
+    }
+
+    .contact {
+      display: grid;
+      gap: 8px;
+      justify-items: end;
+      color: var(--muted);
+      font-size: 14px;
+      text-align: right;
+    }
+
+    .button-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+      gap: 8px;
+      margin-top: 6px;
+    }
+
+    .button {
+      display: inline-flex;
+      align-items: center;
+      min-height: 36px;
+      padding: 7px 11px;
+      border: 1px solid var(--line);
+      border-radius: 6px;
+      background: var(--panel);
+      color: var(--ink);
+      font-size: 14px;
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .button.primary {
+      border-color: var(--accent);
+      background: var(--accent);
+      color: #fff;
+    }
+
+    main {
+      display: grid;
+      gap: 20px;
+      padding-top: 24px;
+      max-width: 100%;
+    }
+
+    section {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      box-shadow: var(--shadow);
+      overflow: hidden;
+    }
+
+    .section-inner {
+      padding: 22px;
+      min-width: 0;
+    }
+
+    h2 {
+      margin: 0 0 8px;
+      color: var(--accent);
+      font-size: 24px;
+      line-height: 1.2;
+      letter-spacing: 0;
+    }
+
+    h3 {
+      margin: 0;
+      font-size: 21px;
+      line-height: 1.25;
+      letter-spacing: 0;
+    }
+
+    p {
+      margin: 8px 0 0;
+      overflow-wrap: anywhere;
+    }
+
+    .muted {
+      color: var(--muted);
+    }
+
+    .stack {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+      margin-top: 12px;
+    }
+
+    .chip {
+      display: inline-flex;
+      align-items: center;
+      min-height: 28px;
+      padding: 4px 8px;
+      border-radius: 999px;
+      border: 1px solid var(--line);
+      background: var(--soft);
+      color: #24384c;
+      font-size: 13px;
+      font-weight: 700;
+      max-width: 100%;
+      overflow-wrap: anywhere;
+    }
+
+    .project-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.05fr) minmax(320px, 0.95fr);
+      gap: 22px;
+      align-items: stretch;
+    }
+
+    .project-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 14px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .project-type {
+      color: var(--muted);
+      font-size: 14px;
+      white-space: nowrap;
+    }
+
+    ul {
+      margin: 12px 0 0;
+      padding-left: 20px;
+    }
+
+    li {
+      margin: 7px 0;
+      overflow-wrap: anywhere;
+    }
+
+    .evidence {
+      display: grid;
+      gap: 10px;
+      margin-top: 14px;
+    }
+
+    .evidence-item {
+      padding: 12px;
+      border-left: 4px solid var(--accent);
+      background: #f9fcfe;
+      border-radius: 6px;
+      overflow-wrap: anywhere;
+    }
+
+    .evidence-item strong {
+      display: block;
+      margin-bottom: 3px;
+    }
+
+    .boundary {
+      margin-top: 14px;
+      padding: 12px;
+      border: 1px solid #dfcfae;
+      border-left: 4px solid var(--warning);
+      border-radius: 6px;
+      background: #fff8eb;
+      color: #3f3425;
+      font-size: 14px;
+      overflow-wrap: anywhere;
+    }
+
+    .diagram {
+      min-height: 100%;
+      padding: 18px;
+      border-radius: 8px;
+      background: linear-gradient(180deg, #eef5f9 0%, #ffffff 100%);
+      border: 1px solid var(--line);
+    }
+
+    .diagram-title {
+      margin: 0 0 14px;
+      color: var(--accent);
+      font-size: 16px;
+      font-weight: 800;
+    }
+
+    .flow {
+      display: grid;
+      gap: 10px;
+    }
+
+    .node {
+      padding: 11px 12px;
+      border: 1px solid var(--line);
+      border-radius: 7px;
+      background: #fff;
+      font-weight: 700;
+      box-shadow: 0 6px 16px rgba(24, 35, 50, 0.06);
+      overflow-wrap: anywhere;
+    }
+
+    .node span {
+      display: block;
+      margin-top: 3px;
+      color: var(--muted);
+      font-size: 13px;
+      font-weight: 400;
+    }
+
+    .arrow {
+      justify-self: center;
+      width: 2px;
+      height: 16px;
+      background: var(--accent-2);
+      border-radius: 2px;
+      font-size: 0;
+      line-height: 0;
+    }
+
+    .two-col {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .note {
+      padding: 14px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: #fbfdff;
+    }
+
+    footer {
+      padding-top: 20px;
+      color: var(--muted);
+      font-size: 13px;
+      text-align: center;
+    }
+
+    @media (max-width: 820px) {
+      header,
+      .project-grid,
+      .two-col {
+        grid-template-columns: 1fr;
+      }
+
+      h1 {
+        font-size: 34px;
+      }
+
+      .page {
+        width: 100%;
+        max-width: 100%;
+        padding: 24px 16px 36px;
+      }
+
+      header,
+      main,
+      section,
+      .section-inner,
+      .project-grid,
+      .diagram,
+      .note {
+        width: 100%;
+        max-width: 100%;
+      }
+
+      .section-inner {
+        padding: 18px;
+      }
+
+      .contact,
+      .button-row {
+        justify-items: start;
+        justify-content: flex-start;
+        text-align: left;
+      }
+
+      .project-head {
+        display: grid;
+      }
+
+      .project-type {
+        white-space: normal;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header>
+      <div>
+        <p class="eyebrow">Project evidence for CV screening and technical interviews</p>
+        <h1>Ariel Karas</h1>
+        <p class="subtitle">Hardware-aware DevOps and automation profile: CI/CD packaging, Dockerized services, AWS ECR delivery patterns, Jenkins/Kubernetes capstone exposure and production-validation thinking.</p>
+      </div>
+      <div class="contact">
+        <div>Ramat Gan, Israel</div>
+        <div><a href="mailto:Ariel1434@gmail.com">Ariel1434@gmail.com</a> | <a href="https://github.com/ArielKaras">GitHub</a></div>
+        <div class="button-row">
+          <a class="button primary" href="https://github.com/ArielKaras/User-Ip-Viewer">User-IP-Viewer</a>
+          <a class="button" href="https://github.com/ArielKaras/zia-livescores">zia-livescores</a>
+          <a class="button" href="https://www.linkedin.com/in/ariel-karas">LinkedIn</a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section>
+        <div class="section-inner">
+          <h2>What This Page Proves</h2>
+          <p>This page supports the CV portfolio line with concrete, public evidence. It is intentionally narrow: it shows hands-on CI/CD, Docker, testing, security scanning, AWS ECR image delivery and Jenkins/Kubernetes learning exposure. It does not claim senior platform ownership, production Kubernetes ownership or enterprise-scale SRE responsibility.</p>
+          <div class="stack">
+            <span class="chip">GitHub Actions</span>
+            <span class="chip">Docker</span>
+            <span class="chip">Node.js</span>
+            <span class="chip">React</span>
+            <span class="chip">Python / Flask</span>
+            <span class="chip">Jenkins</span>
+            <span class="chip">Snyk</span>
+            <span class="chip">AWS ECR</span>
+            <span class="chip">Kubernetes patterns</span>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <div class="section-inner project-grid">
+          <div>
+            <div class="project-head">
+              <h3>User-IP-Viewer</h3>
+              <span class="project-type">Public DevOps portfolio proof</span>
+            </div>
+            <p class="muted">React/Node application used as a practical CI/CD and container delivery project.</p>
+            <div class="evidence">
+              <div class="evidence-item">
+                <strong>CI validation</strong>
+                GitHub Actions installs backend/frontend dependencies, runs lint and tests/build checks, runs optional Snyk scan and validates a combined Docker build.
+              </div>
+              <div class="evidence-item">
+                <strong>Container packaging</strong>
+                Backend, frontend and combined Dockerfiles show packaging practice, with smoke-test support and testable local execution.
+              </div>
+              <div class="evidence-item">
+                <strong>Delivery pattern</strong>
+                Dev workflow builds and pushes images to AWS ECR through OIDC. Prod workflow promotes a previously built dev image after verifying the source artifact exists, avoiding a blind rebuild.
+              </div>
+            </div>
+            <div class="boundary">
+              Boundary: this is a public portfolio project and CI/CD proof asset. It should be discussed as hands-on delivery practice, not as enterprise production platform ownership.
+            </div>
+            <div class="stack">
+              <a class="chip" href="https://github.com/ArielKaras/User-Ip-Viewer/blob/main/.github/workflows/ci.yml">CI workflow</a>
+              <a class="chip" href="https://github.com/ArielKaras/User-Ip-Viewer/blob/main/.github/workflows/cd-dev.yml">Dev CD</a>
+              <a class="chip" href="https://github.com/ArielKaras/User-Ip-Viewer/blob/main/.github/workflows/cd-prod.yml">Prod promotion</a>
+              <a class="chip" href="https://github.com/ArielKaras/User-Ip-Viewer/blob/main/Dockerfile.combined">Combined Dockerfile</a>
+            </div>
+          </div>
+          <div class="diagram" aria-label="User-IP-Viewer CI/CD flow">
+            <p class="diagram-title">CI/CD Evidence Flow</p>
+            <div class="flow">
+              <div class="node">Code change<span>React frontend + Node backend</span></div>
+              <div class="arrow">down</div>
+              <div class="node">CI checks<span>Install, lint, tests, frontend build, Snyk, Docker build</span></div>
+              <div class="arrow">down</div>
+              <div class="node">Dev image<span>Docker image pushed to AWS ECR using GitHub OIDC</span></div>
+              <div class="arrow">down</div>
+              <div class="node">Promotion guard<span>Prod workflow verifies source image exists before promotion</span></div>
+              <div class="arrow">down</div>
+              <div class="node">Traceable artifact<span>Promotion without rebuilding the production image</span></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <div class="section-inner project-grid">
+          <div>
+            <div class="project-head">
+              <h3>zia-livescores</h3>
+              <span class="project-type">iNT DevOps capstone exposure</span>
+            </div>
+            <p class="muted">Team capstone project for a live-score web application consuming a sports API.</p>
+            <div class="evidence">
+              <div class="evidence-item">
+                <strong>Service decomposition</strong>
+                Python/Flask backend, frontend and repeater services, each packaged with service-level Dockerfiles.
+              </div>
+              <div class="evidence-item">
+                <strong>Jenkins delivery language</strong>
+                Dev and prod Jenkinsfiles for service build/deploy flows, including image tagging, push steps and downstream deploy triggering.
+              </div>
+              <div class="evidence-item">
+                <strong>Deployment patterns</strong>
+                Kubernetes manifests and a custom Jenkins agent with Docker, AWS CLI, kubectl and Snyk support demonstrate ECR/EKS-style capstone patterns.
+              </div>
+            </div>
+            <div class="boundary">
+              Boundary: this is training/capstone evidence with team contribution. It supports Jenkins, Docker, Kubernetes and ECR/EKS exposure, not production ownership claims.
+            </div>
+            <div class="stack">
+              <a class="chip" href="https://github.com/ArielKaras/zia-livescores/tree/main/infra/jenkins">Jenkins pipelines</a>
+              <a class="chip" href="https://github.com/ArielKaras/zia-livescores/tree/main/infra/k8s">K8s manifests</a>
+              <a class="chip" href="https://github.com/ArielKaras/zia-livescores/tree/main/services">Services</a>
+              <a class="chip" href="https://github.com/ArielKaras/zia-livescores/blob/main/infra/jenkins/JenkinsAgent.Dockerfile">Jenkins agent</a>
+            </div>
+          </div>
+          <div class="diagram" aria-label="zia-livescores capstone architecture">
+            <p class="diagram-title">Capstone Delivery Map</p>
+            <div class="flow">
+              <div class="node">Services<span>Backend, frontend and repeater Python/Flask services</span></div>
+              <div class="arrow">down</div>
+              <div class="node">Docker packaging<span>Service Dockerfiles and image build steps</span></div>
+              <div class="arrow">down</div>
+              <div class="node">Jenkins pipelines<span>Dev/prod build and deploy workflows</span></div>
+              <div class="arrow">down</div>
+              <div class="node">Security/tooling<span>Snyk, AWS CLI, Docker and kubectl in Jenkins agent</span></div>
+              <div class="arrow">down</div>
+              <div class="node">Kubernetes patterns<span>Deployment manifests and ECR/EKS-style learning exposure</span></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <div class="section-inner">
+          <h2>Next Proof Asset</h2>
+          <div class="two-col">
+            <div class="note">
+              <h3>simulated-hil-ci-pipeline</h3>
+              <p>Planned portfolio project that will connect Ariel's hardware-validation background with public CI/CD evidence: synthetic serial logs, Python parser, Pytest validation, Docker execution, GitHub Actions/Jenkins pipeline and generated report artifacts.</p>
+            </div>
+            <div class="note">
+              <h3>Why It Matters</h3>
+              <p>The strongest market lane is not generic DevOps. It is production/release automation for hardware-aware environments: turning messy device behavior into structured evidence that CI/CD systems can validate.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      Last updated: 2026-06-07. This page is a public-safe summary of project evidence and intentionally avoids private infrastructure details.
+    </footer>
+  </div>
+</body>
+</html>
