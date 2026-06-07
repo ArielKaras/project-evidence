@@ -1,14 +1,18 @@
-# Publish Options For CV Link
+# Published CV Portfolio Link
 
-## Recommended
+## Published URL
 
-Use a dedicated GitHub Pages site:
+The project evidence page is published here:
 
 ```text
 https://arielkaras.github.io/project-evidence/
 ```
 
-This is the cleanest CV link because it is short and belongs to Ariel's GitHub identity.
+Repository:
+
+```text
+https://github.com/ArielKaras/project-evidence
+```
 
 ## CV Line After Publishing
 
@@ -25,18 +29,13 @@ The one-page CV is already doing the screening job. The portfolio page should do
 - Keep claims bounded and interview-safe.
 - Avoid overclaiming production Kubernetes or senior SRE ownership.
 
-## Publishing Constraint
+## Published Status
 
-GitHub CLI is not authenticated on this machine right now:
+GitHub Pages was enabled from:
 
 ```text
-gh auth status -> not logged in
+branch: main
+path: /
 ```
 
-After GitHub auth is available, publish the site through either:
-
-```powershell
-gh auth login
-```
-
-or by using the GitHub web UI to upload `index.html` into the selected Pages repo.
+The public page returned HTTP 200 after the Pages build completed.
