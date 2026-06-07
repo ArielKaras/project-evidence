@@ -39,3 +39,13 @@ path: /
 ```
 
 The public page returned HTTP 200 after the Pages build completed.
+
+## UX/UI Redesign Status
+
+The page was upgraded with a stronger evidence-first interface:
+
+- 30-second signal panel.
+- Recruiter/hiring-manager scan cards.
+- Public-safe visual proof assets for CI/CD and Jenkins evidence.
+- Evidence matrix separating strong proof, bounded exposure and next proof.
+- Mobile QA at 390px with no horizontal overflow.
